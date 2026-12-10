@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beep After 多语言声音装置｜Xingli Wang</title>
+
+<meta name="description" content="仿复古公用电话的墙面装置：用任何语言留言，系统转写并打印成标签贴上留言墙；按 8 个语言按钮之一，就能听到别人的留言，并拿到原文加英文翻译的小票。">
+<link rel="stylesheet" href="../style.css">
+<script>try{if(localStorage.getItem('lang')==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>Xingli Wang<small>Kyra</small></a>
+<nav class="nav"><a href="../index.html#abilities"><span class="zh">能力</span><span class="en" lang="en">Abilities</span></a><a href="../index.html#work"><span class="zh">作品</span><span class="en" lang="en">Work</span></a><a href="../index.html#process"><span class="zh">工作方式</span><span class="en" lang="en">Process</span></a><a href="../about.html"><span class="zh">关于</span><span class="en" lang="en">About</span></a></nav>
+<div class="top-r"><a class="cta-s" href="../index.html#contact"><span class="zh">联系我</span><span class="en" lang="en">Contact</span></a><button class="lang" type="button" aria-label="切换语言 Switch language"><span class="zh">EN</span><span class="en">中</span></button></div>
+</div></header>
+<main>
+<article class="cs">
+<header class="cs-head"><div class="wrap">
+<p class="crumb"><a href="../index.html#work"><span class="zh">作品</span><span class="en" lang="en">Work</span></a><span>/</span>Beep After</p>
+<p class="meta-line"><span class="zh">交互装置 · 已展出</span><span class="en" lang="en">Interactive installation · Exhibited</span><span>2026</span></p>
+<h1><span class="zh">Beep After 多语言声音装置</span><span class="en" lang="en">Beep After</span></h1>
+<p class="lead"><span class="zh">仿复古公用电话的墙面装置：用任何语言留言，系统转写并打印成标签贴上留言墙；按 8 个语言按钮之一，就能听到别人的留言，并拿到原文加英文翻译的小票。</span><span class="en" lang="en">A wall-mounted ‘communication terminal’ with a vintage handset: leave a voice message in any language and it is transcribed and printed for a shared wall; press one of eight language buttons to hear someone else&#x27;s and get a receipt with the original and an English translation.</span></p>
+<div class="cs-sum">
+<div class="cs-proof"><p class="k"><span class="zh">这个项目体现了</span><span class="en" lang="en">What this shows</span></p><p class="proof-line"><span class="zh">能做稳定可用的语音 + 打印系统，支持多语言。</span><span class="en" lang="en">Builds a reliable multilingual voice-and-print system.</span></p><ul class="tags"><li data-cap="ai"><span class="zh">AI 应用落地</span><span class="en" lang="en">Applied AI</span></li><li data-cap="proto"><span class="zh">软硬件原型</span><span class="en" lang="en">Hardware &amp; software prototyping</span></li></ul></div>
+<dl class="facts"><div><dt>8</dt><dd><span class="zh">种语言</span><span class="en" lang="en">languages</span></dd></div><div><dt>6</dt><dd><span class="zh">种文字</span><span class="en" lang="en">writing systems</span></dd></div><div><dt>2</dt><dd><span class="zh">台蓝牙热敏打印机</span><span class="en" lang="en">BLE printers</span></dd></div></dl>
+</div>
+</div></header>
+<div class="wrap"><div class="cs-hero"><img src="../img/beep-hero.jpg" width="1600" height="2133" alt="Beep After" decoding="async"></div></div>
+<div class="wrap cs-grid">
+<aside class="cs-meta"><dl><div><dt><span class="zh">时间</span><span class="en" lang="en">When</span></dt><dd><span class="zh">2026 第一学期</span><span class="en" lang="en">Semester 1 2026</span></dd></div><div><dt><span class="zh">类型</span><span class="en" lang="en">Type</span></dt><dd><span class="zh">Creating Connections Studio</span><span class="en" lang="en">Creating Connections Studio</span></dd></div><div><dt><span class="zh">团队</span><span class="en" lang="en">Team</span></dt><dd><span class="zh">4 人：Kyra、Emma、Tzu-Hao、Leo</span><span class="en" lang="en">4: Kyra, Emma, Tzu-Hao, Leo</span></dd></div><div><dt><span class="zh">我的角色</span><span class="en" lang="en">My role</span></dt><dd><span class="zh">全部代码与系统集成；语言按钮设计；制作与表面处理</span><span class="en" lang="en">All code and system integration; language-button design; fabrication &amp; finish</span></dd></div><div><dt><span class="zh">工具</span><span class="en" lang="en">Tools</span></dt><dd><span class="zh">Python、faster-whisper、翻译、蓝牙热敏打印机、Arduino、Fusion 360、3D 打印</span><span class="en" lang="en">Python, faster-whisper, translation, BLE thermal printers, Arduino, Fusion 360, 3D printing</span></dd></div></dl></aside>
+<div class="cs-main">
+<section class="cs-sec"><h2><span class="zh">动手试试</span><span class="en" lang="en">Try it</span></h2><div class="cs-body"><details class="demo" open><summary><span class="demo-k"><span class="zh">试一试</span><span class="en" lang="en">Try it</span></span><span class="demo-t"><span class="zh">按一个语言按钮，听留言并打印双语小票。</span><span class="en" lang="en">Press a language to hear a message and print a bilingual receipt.</span></span><span class="demo-i" aria-hidden="true"></span></summary><div class="demo-body"><div class="beep"><div><div class="langs" id="langs"><button type="button" data-i="0">한국어</button><button type="button" data-i="1">中文</button><button type="button" data-i="2">Español</button><button type="button" data-i="3">日本語</button><button type="button" data-i="4">ภาษาไทย</button><button type="button" data-i="5">हिन्दी</button><button type="button" data-i="6">Indonesia</button><button type="button" data-i="7">English</button></div><canvas class="wave" id="wave" aria-hidden="true"></canvas></div><div><div class="ticket" id="ticket"><div class="ti">Beep After</div><div class="sm" style="text-align:center;font-size:11px">Creative Connection</div><hr><div class="sm" id="tl" style="font-size:11px"></div><div class="orig" id="to"></div><div class="sm" style="font-size:11px">English Translation</div><div id="te" style="font-weight:600"></div><hr><div class="sm" id="tn" style="font-size:11px"></div></div><p class="sample" id="beepnote" style="margin-top:8px"><span class="zh">按任意语言，听一段留言并打印小票。</span><span class="en" lang="en">Press a language to hear a message and print its receipt.</span></p></div></div></div></details></div></section>
+<section class="cs-sec"><h2><span class="zh">出发点</span><span class="en" lang="en">Why</span></h2><div class="cs-body"><p><span class="zh">22.8% 的澳洲人在家说英语以外的语言。我们想用声音、语言和留下痕迹的动作，鼓励多元文化社区里的交流。小组最初的方案输入太多、还有隐私问题，于是收敛成一个熟悉的动作：拿起、按下、听、说、打印、贴上。</span><span class="en" lang="en">22.8% of Australians speak a language other than English at home. We wanted voice, language and trace-making to encourage exchange. Our first concept had too many inputs and privacy issues, so we narrowed it to one familiar ritual: pick up, press, listen, speak, print, attach.</span></p></div></section><section class="cs-sec"><h2><span class="zh">我做了什么</span><span class="en" lang="en">What I did</span></h2><div class="cs-body"><ol class="nar-list"><li><span class="zh">用 Python 写完整流程：语音识别（Google STT → Whisper → 离线更快的 faster-whisper）、语言识别、翻译、录音存储与回放、Arduino 按键输入。</span><span class="en" lang="en">Wrote the whole Python flow: speech recognition (Google STT → Whisper → faster, offline faster-whisper), language detection, translation, audio storage and playback, Arduino button input.</span></li><li><span class="zh">让两台蓝牙热敏打印机稳定工作：常驻连接线程、断线重连、冷却和忙碌锁。</span><span class="en" lang="en">Made two BLE thermal printers reliable with a persistent connection thread, reconnection, cooldown and busy-locks.</span></li><li><span class="zh">多语言打印：位图渲染和按语言切换字体，支持韩文、泰文、印地文、日文和中文，反复实物打印测试。</span><span class="en" lang="en">Multilingual printing with bitmap rendering and per-language fonts for Korean, Thai, Hindi, Japanese and Chinese, tested on real prints.</span></li><li><span class="zh">设计并 3D 打印语言按钮（直径从 50 改到 49 mm）和电话支架；喷漆处理展板和电话。</span><span class="en" lang="en">Designed and 3D-printed the language buttons (refined from 50 to 49 mm) and the handset holder; spray-painted the board and phone.</span></li><li><span class="zh">Tzu-Hao 做了早期的拨号盘和语言投影原型及键盘接线，Emma 负责海报和摄影。</span><span class="en" lang="en">Tzu-Hao built early dial-pad and language-projection prototypes and keypad wiring; Emma did the poster and photography.</span></li></ol></div></section>
+<section class="cs-sec"><h2><span class="zh">成果</span><span class="en" lang="en">Outcome</span></h2><div class="cs-body"><p class="outcome"><span class="zh">装置完成并展出：8 种语言、6 种文字，两种打印输出（留言墙标签和双语小票）。现场有知情同意说明，可以只听不录，展后删除全部录音。</span><span class="en" lang="en">Exhibited as a working installation: 8 languages across 6 writing systems and two print outputs (wall labels and bilingual receipts). On-site consent signage, a listen-only option, and all recordings deleted after the show.</span></p></div></section>
+</div>
+</div>
+<section class="wrap cs-gal"><h2 class="gal-h"><span class="zh">过程与细节</span><span class="en" lang="en">Process &amp; details</span></h2><div class="gal"><figure><img src="../img/beep-buttons.jpg" width="1200" height="1600" alt="8 个语言按钮" loading="lazy" decoding="async"><figcaption><span class="zh">8 个语言按钮</span><span class="en" lang="en">The eight language buttons</span></figcaption></figure><figure><img src="../img/beep-receipt.jpg" width="1200" height="1600" alt="原文 + 英文翻译小票" loading="lazy" decoding="async"><figcaption><span class="zh">原文 + 英文翻译小票</span><span class="en" lang="en">Receipt with original text and English translation</span></figcaption></figure><figure><img src="../img/beep-handset.jpg" width="1200" height="1600" alt="复古电话听筒" loading="lazy" decoding="async"><figcaption><span class="zh">复古电话听筒</span><span class="en" lang="en">Vintage handset</span></figcaption></figure><figure><img src="../img/beep-storyboard.jpg" width="1535" height="1024" alt="留言回放流程故事板" loading="lazy" decoding="async"><figcaption><span class="zh">留言回放流程故事板</span><span class="en" lang="en">Message playback storyboard</span></figcaption></figure><figure><img src="../img/beep-layout.jpg" width="1172" height="936" alt="按钮排布设计" loading="lazy" decoding="async"><figcaption><span class="zh">按钮排布设计</span><span class="en" lang="en">Button layout</span></figcaption></figure><figure><img src="../img/beep-fusion.jpg" width="1400" height="910" alt="Fusion 360 按钮外壳建模" loading="lazy" decoding="async"><figcaption><span class="zh">Fusion 360 按钮外壳建模</span><span class="en" lang="en">Button casing in Fusion 360</span></figcaption></figure><figure><img src="../img/beep-sketch.jpg" width="920" height="1260" alt="小组早期概念草图" loading="lazy" decoding="async"><figcaption><span class="zh">小组早期概念草图</span><span class="en" lang="en">Early group concept sketch</span></figcaption></figure></div></section>
+<nav class="wrap pn"><a href="lulu.html"><small><span class="zh">上一个</span><span class="en" lang="en">Previous</span></small><span class="zh">Lulu AI 小羊陪伴机器人</span><span class="en" lang="en">Lulu, an AI sheep companion</span></a><a href="cells-in-flow.html"><small><span class="zh">下一个</span><span class="en" lang="en">Next</span></small><span class="zh">Cells In Flow 身体追踪生成环境</span><span class="en" lang="en">Cells In Flow</span></a></nav>
+</article>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<div class="foot-main">
+<div><p class="eyebrow"><span class="zh">联系</span><span class="en" lang="en">Contact</span></p><h2 class="foot-h"><span class="zh">正在寻找交互设计、AI 硬件与 AI 产品方向的实习机会。</span><span class="en" lang="en">Looking for internships in interaction design, AI hardware and AI product.</span></h2></div>
+<div class="foot-links"><a class="mail" href="mailto:Kyrawang108@gmail.com">Kyrawang108@gmail.com</a><a href="https://github.com/silviawang5888-create" target="_blank" rel="noopener">GitHub ↗</a><a href="../about.html"><span class="zh">教育与技能 →</span><span class="en" lang="en">Education &amp; skills →</span></a></div>
+</div>
+<div class="foot-base"><span>© 2026 Xingli Wang (Kyra)</span><a href="#top"><span class="zh">回到顶部 ↑</span><span class="en" lang="en">Back to top ↑</span></a></div>
+</div></footer>
+<div class="lb" hidden><button type="button" class="lb-x" aria-label="关闭 Close">×</button><img alt=""><p></p></div>
+<script src="../site.js"></script>
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const zh=()=>document.documentElement.dataset.lang!=='en';
+function fit(cv){const d=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;cv.width=w*d;cv.height=h*d;const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);return {c,w,h}}
+function runner(cv,frame){let on=false,raf=0;const loop=t=>{frame(t);raf=on?requestAnimationFrame(loop):0};
+  new IntersectionObserver(es=>{on=es[0].isIntersecting&&!still;if(on&&!raf)raf=requestAnimationFrame(loop);if(!on)frame(performance.now())}).observe(cv)}
+
+/* ---------- The Baby Island ---------- */
+if(document.getElementById('chips')){const chips=document.getElementById('chips'),prods=[...document.querySelectorAll('.prod')],n=document.getElementById('cartn');let count=0;
+chips.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;chips.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  prods.forEach(p=>p.hidden=!(b.dataset.s==='all'||p.dataset.s===b.dataset.s))});
+prods.forEach(p=>p.querySelector('button').addEventListener('click',ev=>{const b=ev.currentTarget;count++;n.textContent=count;n.classList.add('bump');setTimeout(()=>n.classList.remove('bump'),250);
+  b.classList.add('ok');const old=b.innerHTML;b.innerHTML='<span>✓</span>';setTimeout(()=>{b.classList.remove('ok');b.innerHTML=old},1100)}));
+const sv=document.getElementById('sview'),shop=document.getElementById('shop');
+sv.addEventListener('click',()=>{const m=shop.classList.toggle('mob');sv.innerHTML=m?'<span class="zh">切换电脑视图</span><span class="en" lang="en">Switch to desktop</span>':'<span class="zh">切换手机视图</span><span class="en" lang="en">Switch to mobile</span>'});}
+
+/* ---------- Inside a Drop of Saliva ---------- */
+if(document.getElementById('sal')){const cv=document.getElementById('sal');let g=fit(cv);new ResizeObserver(()=>{g=fit(cv);draw(performance.now())}).observe(cv);
+const COL=['#ff7a1a','#2fd6c0','#8a5cff','#ff3d8a'];let journey=-1,boost=[0,0,0,0];
+function layout(){const {w,h}=g;const bw=Math.min(w*.17,h*.62),gapx=(w-bw*4)/5;return {bw,gapx,y:(h-bw)/2}}
+function draw(t){const {c,w,h}=g;c.clearRect(0,0,w,h);const {bw,gapx,y}=layout();const n=16,s=bw/n;
+  const jt=journey<0?-1:(t-journey)/1000;if(jt>9)journey=-1;
+  for(let b=0;b<4;b++){const x0=gapx+b*(bw+gapx);
+    // bridge to next box
+    if(b<3){const bx=x0+bw,len=gapx,cols=Math.max(4,Math.floor(len/s));for(let i=0;i<cols;i++)for(let r=0;r<3;r++){const px=bx+(i+.5)*len/cols,py=h/2+(r-1)*s;
+      let a=.06;if(jt>=0){const head=(jt-(b*2+1.6))/0.6;const pos=i/cols;if(head>pos&&head<pos+.35)a=1}
+      c.fillStyle=a>.5?COL[b+1]:'#1d1c24';c.globalAlpha=a>.5?1:1;c.beginPath();c.arc(px,py,s*.28,0,7);c.fill()}}
+    c.strokeStyle='#2a2933';c.strokeRect(x0-3,y-3,bw+6,bw+6);
+    let lvl=Math.max(.22,boost[b]);if(jt>=0)lvl=Math.max(lvl,Math.max(0,1-Math.abs(jt-(b*2+1))/1.6));
+    for(let i=0;i<n;i++)for(let j=0;j<n;j++){const cx=i-7.5,cy=j-7.5;let v=0;
+      if(b===0)v=.5+.5*Math.sin(Math.hypot(cx,cy)*.9-t/250);
+      else if(b===1)v=.5+.5*Math.sin(cx*.6+t/300)*Math.cos(cy*.35-t/500);
+      else if(b===2)v=(((i+Math.floor(t/180))%8===0)||((j+Math.floor(t/240))%8===0))?1:.08;
+      else v=((i*7+j*13)%64)/64<((t/40)%64)/64?1:.06;
+      const a=.07+.93*v*lvl;c.globalAlpha=Math.max(.07,a);c.fillStyle=a>.12?COL[b]:'#24232c';c.beginPath();c.arc(x0+(i+.5)*s,y+(j+.5)*s,s*.36,0,7);c.fill()}
+    c.globalAlpha=1;c.fillStyle='#8e8b96';c.font='12px Instrument, sans-serif';c.textAlign='center';c.fillText(['Pattern','Sense','Connect','Assemble'][b],x0+bw/2,y+bw+18)}
+  boost=boost.map(v=>Math.max(0,v-.008))}
+runner(cv,draw);
+document.getElementById('salgo').addEventListener('click',()=>{journey=performance.now();if(still)draw(performance.now()+3000)});
+document.querySelectorAll('[data-b]').forEach(b=>b.addEventListener('click',()=>{boost[+b.dataset.b]=1;if(still)draw(performance.now())}));}
+
+/* ---------- Beneath the Signature ---------- */
+if(document.getElementById('q')){const M={a:'.-',b:'-...',c:'-.-.',d:'-..',e:'.',f:'..-.',g:'--.',h:'....',i:'..',j:'.---',k:'-.-',l:'.-..',m:'--',n:'-.',o:'---',p:'.--.',q:'--.-',r:'.-.',s:'...',t:'-',u:'..-',v:'...-',w:'.--',x:'-..-',y:'-.--',z:'--..',0:'-----',1:'.----',2:'..---',3:'...--',4:'....-',5:'.....',6:'-....',7:'--...',8:'---..',9:'----.'};
+const Q=['试用期可以直接辞退我吗？','Can my landlord keep my bond?','房东可以不退押金吗？','Do I own the logo a freelancer designed?','公司可以随便看我的工作邮箱吗？'];
+const q=document.getElementById('q'),paper=document.getElementById('paper'),mb=document.getElementById('mbar'),sig=document.getElementById('sig'),signed=document.getElementById('signed');
+function morse(s){let out=[];for(const ch of s.toLowerCase()){if(M[ch])out.push(M[ch]);else if(/\s/.test(ch))out.push('/');else{const code=ch.codePointAt(0);out.push(code.toString(2).slice(-6).replace(/0/g,'.').replace(/1/g,'-'))}}return out.join(' ')}
+function ask(text){text=(text||'').trim()||Q[0];document.getElementById('qtxt').textContent='Q: '+text;document.getElementById('morse').textContent=morse(text);
+  mb.style.width='0';paper.classList.remove('out');signed.textContent='';clear();requestAnimationFrame(()=>{mb.style.width='50.8%';setTimeout(()=>paper.classList.add('out'),500)})}
+document.getElementById('qgo').addEventListener('click',()=>ask(q.value));
+q.addEventListener('keydown',ev=>{if(ev.key==='Enter')ask(q.value)});
+document.getElementById('qrand').addEventListener('click',()=>{const t=Q[Math.floor(Math.random()*Q.length)];q.value=t;ask(t)});
+let sg,drawing=false,ink=0;function clear(){sg=fit(sig);sg.c.lineWidth=2.4;sg.c.lineCap='round';sg.c.strokeStyle='#1b1b1a';ink=0}
+sig.addEventListener('pointerdown',ev=>{if(!sg)clear();drawing=true;sig.setPointerCapture(ev.pointerId);const b=sig.getBoundingClientRect();sg.c.beginPath();sg.c.moveTo(ev.clientX-b.left,ev.clientY-b.top)});
+sig.addEventListener('pointermove',ev=>{if(!drawing)return;const b=sig.getBoundingClientRect();sg.c.lineTo(ev.clientX-b.left,ev.clientY-b.top);sg.c.stroke();ink++});
+sig.addEventListener('pointerup',()=>{drawing=false;if(ink>12)signed.textContent=zh()?'你签了。你确定这份 AI 答案是对的吗？':'You signed. Are you sure the AI answer is right?'});}
+
+/* ---------- Lulu ---------- */
+if(document.getElementById('lsvg')){const svg=document.getElementById('lsvg'),head=document.getElementById('lhead'),el=document.getElementById('el'),er=document.getElementById('er'),eyes=document.getElementById('eyes'),happy=document.getElementById('happy'),say=document.getElementById('lsay'),toy=svg.closest('.demo-body')||svg.parentNode;
+const LINES_ZH=['咩～你好呀！','今天也要好好吃饭哦。','被摸头好开心！','要不要听我唱歌？','我在看着你哦 👀'.replace(' 👀','')],LINES_EN=['Baa~ hello!','Remember to eat well today.','Head pats make me happy!','Want to hear me sing?','I’m watching you.'];
+let i=0;
+function look(ev){const b=svg.getBoundingClientRect();const x=(ev.clientX-b.left)/b.width*320,y=(ev.clientY-b.top)/b.height*260;
+  const dx=Math.max(-1,Math.min(1,(x-160)/160)),dy=Math.max(-1,Math.min(1,(y-118)/140));
+  el.setAttribute('x',128+dx*8);er.setAttribute('x',174+dx*8);el.setAttribute('y',106+dy*5);er.setAttribute('y',106+dy*5);
+  head.style.transform=`rotate(${dx*12}deg)`}
+toy.addEventListener('pointermove',look);
+function pat(){eyes.style.display='none';happy.style.display='';i=(i+1)%LINES_ZH.length;say.textContent=zh()?LINES_ZH[i]:LINES_EN[i];setTimeout(()=>{eyes.style.display='';happy.style.display='none'},1300)}
+document.getElementById('lpat').addEventListener('click',pat);svg.addEventListener('click',pat);
+document.getElementById('lsing').addEventListener('click',()=>{say.textContent=zh()?'♪ 咩咩咩～跟着节奏摇摆 ♪':'♪ Baa baa baa~ dancing along ♪';svg.classList.remove('dancing');void svg.offsetWidth;svg.classList.add('dancing');
+  try{const ac=new (window.AudioContext||window.webkitAudioContext)();[523,587,659,784,659,587].forEach((f,k)=>{const o=ac.createOscillator(),gn=ac.createGain();o.type='triangle';o.frequency.value=f;gn.gain.setValueAtTime(.0001,ac.currentTime+k*.22);gn.gain.exponentialRampToValueAtTime(.12,ac.currentTime+k*.22+.02);gn.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+k*.22+.2);o.connect(gn).connect(ac.destination);o.start(ac.currentTime+k*.22);o.stop(ac.currentTime+k*.22+.22)})}catch(e){}});}
+
+/* ---------- Beep After ---------- */
+if(document.getElementById('langs')){const L=[["한국어", "Korean", "안녕하세요 사랑해요", "hello i love you", 1], ["中文", "Chinese", "你好我想要看电视", "Hello I want to watch TV", 1], ["Español", "Spanish", "Hola me llamo Ari y estoy haciendo una prueba de sonido", "Hi, my name is Ari and I'm doing a sound test", 1], ["日本語", "Japanese", "おはよう", "Good morning", 1], ["ภาษาไทย", "Thai", "สวัสดีจากเมลเบิร์น", "Hello from Melbourne", 0], ["हिन्दी", "Hindi", "नमस्ते, आप कैसे हैं?", "Hello, how are you?", 0], ["Indonesia", "Indonesian", "Halo, senang bertemu!", "Hi, nice to meet you!", 0], ["English", "English", "Leave a message after the beep!", "Leave a message after the beep!", 0]];const wave=document.getElementById('wave'),t=document.getElementById('ticket');let wg=fit(wave),playing=0;
+new ResizeObserver(()=>{wg=fit(wave)}).observe(wave);
+function drawWave(ts){const {c,w,h}=wg;c.clearRect(0,0,w,h);const amp=playing&&ts-playing<1600?1:0;c.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue('--accent');c.lineWidth=2;c.beginPath();
+  for(let x=0;x<w;x+=3){const y=h/2+Math.sin(x*.12+ts/60)*Math.sin(x*.023+ts/300)*(h*.38)*amp*(.4+.6*Math.random());x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}
+runner(wave,drawWave);
+document.getElementById('langs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const k=+b.dataset.i,l=L[k];
+  document.querySelectorAll('#langs button').forEach(x=>x.classList.toggle('on',x===b));playing=performance.now();t.classList.remove('out');
+  try{const ac=new (window.AudioContext||window.webkitAudioContext)(),o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.35);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.36)}catch(e){}
+  setTimeout(()=>{document.getElementById('tl').textContent='['+l[1]+']';document.getElementById('to').textContent=l[2];document.getElementById('te').textContent=l[3];
+    document.getElementById('tn').textContent=l[4]?(zh()?'展览现场的真实留言':'A real message from the exhibition'):(zh()?'示例留言':'Sample message');t.classList.add('out')},900)});}
+
+/* ---------- Cells In Flow ---------- */
+if(document.getElementById('cells')){const cv=document.getElementById('cells');let g=fit(cv);new ResizeObserver(()=>{g=fit(cv);seed()}).observe(cv);
+let P=[],mx=-1e3,my=-1e3,lastMove=0,vel=0;
+function seed(){const {w,h}=g;const n=Math.round(Math.min(420,w*h/700));P=[];for(let i=0;i<n;i++)P.push({x:Math.random()*w,y:Math.random()*h,vx:0,vy:0})}
+seed();
+const par=[];function find(i){while(par[i]!==i){par[i]=par[par[i]];i=par[i]}return i}
+function frame(t){const {c,w,h}=g;c.fillStyle='rgba(6,6,8,.35)';c.fillRect(0,0,w,h);const R=16,cell=R,cols=Math.ceil(w/cell)+1,grid=new Map();
+  const moving=t-lastMove<120&&vel>4;
+  P.forEach((p,i)=>{const a=Math.sin(p.x*.008+t/2200)*Math.cos(p.y*.009-t/2600)*Math.PI*2;p.vx+=Math.cos(a)*.05;p.vy+=Math.sin(a)*.05;
+    const dx=mx-p.x,dy=my-p.y,d=Math.hypot(dx,dy);if(d<140&&d>1){const f=(moving?-1.4:.35)*(1-d/140);p.vx+=dx/d*f;p.vy+=dy/d*f}
+    p.vx*=.94;p.vy*=.94;p.x=(p.x+p.vx+w)%w;p.y=(p.y+p.vy+h)%h;par[i]=i;const key=Math.floor(p.x/cell)+Math.floor(p.y/cell)*cols;(grid.get(key)||grid.set(key,[]).get(key)).push(i)});
+  c.strokeStyle='rgba(255,255,255,.18)';c.lineWidth=1;c.beginPath();
+  P.forEach((p,i)=>{const gx=Math.floor(p.x/cell),gy=Math.floor(p.y/cell);for(let ox=-1;ox<=1;ox++)for(let oy=-1;oy<=1;oy++){const arr=grid.get(gx+ox+(gy+oy)*cols);if(!arr)continue;
+    for(const j of arr){if(j<=i)continue;const q=P[j];if(Math.abs(p.x-q.x)+Math.abs(p.y-q.y)<R){par[find(i)]=find(j);c.moveTo(p.x,p.y);c.lineTo(q.x,q.y)}}}});c.stroke();
+  const groups=new Map();P.forEach((p,i)=>{const r=find(i);(groups.get(r)||groups.set(r,[]).get(r)).push(p)});
+  for(const gp of groups.values()){if(gp.length<10)continue;let sx=0,sy=0;gp.forEach(p=>{sx+=p.x;sy+=p.y});sx/=gp.length;sy/=gp.length;const r=6+Math.sqrt(gp.length)*4;
+    const gr=c.createRadialGradient(sx,sy,0,sx,sy,r*2);gr.addColorStop(0,'rgba(255,255,255,.55)');gr.addColorStop(.4,'rgba(255,214,120,.18)');gr.addColorStop(1,'rgba(255,214,120,0)');c.fillStyle=gr;c.beginPath();c.arc(sx,sy,r*2,0,7);c.fill();
+    if(gp.length>40)gp.forEach(p=>{const a=Math.random()*7;p.vx+=Math.cos(a)*3;p.vy+=Math.sin(a)*3})}
+  c.fillStyle='#fff';P.forEach(p=>c.fillRect(p.x-.9,p.y-.9,1.8,1.8));
+  if(mx>0){c.strokeStyle='rgba(255,210,63,.7)';c.lineWidth=1.5;c.beginPath();c.arc(mx,my,moving?22:10,0,7);c.stroke()}}
+runner(cv,frame);
+cv.addEventListener('pointermove',ev=>{const b=cv.getBoundingClientRect(),x=ev.clientX-b.left,y=ev.clientY-b.top;vel=Math.hypot(x-mx,y-my);mx=x;my=y;lastMove=performance.now()});
+cv.addEventListener('pointerleave',()=>{mx=my=-1e3});
+function burst(x,y,rad){P.forEach(p=>{const dx=p.x-x,dy=p.y-y,d=Math.hypot(dx,dy)||1;if(d<rad){p.vx+=dx/d*6;p.vy+=dy/d*6}})}
+cv.addEventListener('pointerdown',ev=>{const b=cv.getBoundingClientRect();burst(ev.clientX-b.left,ev.clientY-b.top,80)});
+document.getElementById('cpop').addEventListener('click',()=>burst(g.w/2,g.h/2,9999));}
+}
+</script>
+</body>
+</html>

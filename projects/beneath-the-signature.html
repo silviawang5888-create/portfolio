@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beneath the Signature AI 法律工作台｜Xingli Wang</title>
+
+<meta name="description" content="当 AI 写的法律答案看起来已经完成，背后是谁在负责，你愿意签字吗？把 630 个 AI 法律答案的专家评分做成 30 张多层热敏小票，并开发了让观众提问、打印、签字的工作台。">
+<link rel="stylesheet" href="../style.css">
+<script>try{if(localStorage.getItem('lang')==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>Xingli Wang<small>Kyra</small></a>
+<nav class="nav"><a href="../index.html#abilities"><span class="zh">能力</span><span class="en" lang="en">Abilities</span></a><a href="../index.html#work"><span class="zh">作品</span><span class="en" lang="en">Work</span></a><a href="../index.html#process"><span class="zh">工作方式</span><span class="en" lang="en">Process</span></a><a href="../about.html"><span class="zh">关于</span><span class="en" lang="en">About</span></a></nav>
+<div class="top-r"><a class="cta-s" href="../index.html#contact"><span class="zh">联系我</span><span class="en" lang="en">Contact</span></a><button class="lang" type="button" aria-label="切换语言 Switch language"><span class="zh">EN</span><span class="en">中</span></button></div>
+</div></header>
+<main>
+<article class="cs">
+<header class="cs-head"><div class="wrap">
+<p class="crumb"><a href="../index.html#work"><span class="zh">作品</span><span class="en" lang="en">Work</span></a><span>/</span>Beneath the Signature</p>
+<p class="meta-line"><span class="zh">数据装置 · 已展出</span><span class="en" lang="en">Data installation · Exhibited</span><span>2026</span></p>
+<h1><span class="zh">Beneath the Signature AI 法律工作台</span><span class="en" lang="en">Beneath the Signature</span></h1>
+<p class="lead"><span class="zh">当 AI 写的法律答案看起来已经完成，背后是谁在负责，你愿意签字吗？把 630 个 AI 法律答案的专家评分做成 30 张多层热敏小票，并开发了让观众提问、打印、签字的工作台。</span><span class="en" lang="en">When an AI-assisted legal answer looks finished, who did the work behind it — and would you sign it? 630 expert-scored AI answers become 30 layered receipts, plus a workstation where visitors ask, print and decide whether to sign.</span></p>
+<div class="cs-sum">
+<div class="cs-proof"><p class="k"><span class="zh">这个项目体现了</span><span class="en" lang="en">What this shows</span></p><p class="proof-line"><span class="zh">能把复杂数据讲清楚，做成让人愿意参与的体验。</span><span class="en" lang="en">Makes complex data legible and turns it into an experience people join in.</span></p><ul class="tags"><li data-cap="ux"><span class="zh">交互与体验设计</span><span class="en" lang="en">Interaction &amp; experience design</span></li><li data-cap="ai"><span class="zh">AI 应用落地</span><span class="en" lang="en">Applied AI</span></li></ul></div>
+<dl class="facts"><div><dt>630</dt><dd><span class="zh">份 AI 答案评分</span><span class="en" lang="en">scored AI answers</span></dd></div><div><dt>30</dt><dd><span class="zh">张数据小票</span><span class="en" lang="en">data receipts</span></dd></div><div><dt>5.08</dt><dd><span class="zh">/ 10 平均分</span><span class="en" lang="en">mean / 10</span></dd></div></dl>
+</div>
+</div></header>
+<div class="wrap"><div class="cs-hero"><img src="../img/bts-hero.jpg" width="1400" height="1846" alt="Beneath the Signature" decoding="async"></div></div>
+<div class="wrap cs-grid">
+<aside class="cs-meta"><dl><div><dt><span class="zh">时间</span><span class="en" lang="en">When</span></dt><dd><span class="zh">2026 第二学期 · 第 13 周展出</span><span class="en" lang="en">Semester 2 2026 · Week 13 exhibition</span></dd></div><div><dt><span class="zh">类型</span><span class="en" lang="en">Type</span></dt><dd><span class="zh">Design with Data · 数据装置</span><span class="en" lang="en">Design with Data · data installation</span></dd></div><div><dt><span class="zh">团队</span><span class="en" lang="en">Team</span></dt><dd><span class="zh">2 人：Lisa Hua、Kyra</span><span class="en" lang="en">2: Lisa Hua &amp; Kyra</span></dd></div><div><dt><span class="zh">我的角色</span><span class="en" lang="en">My role</span></dt><dd><span class="zh">修订后的整体概念、摩斯码小票模板、工作台网页、打印机连接</span><span class="en" lang="en">Revised concept, Morse-code receipt templates, workstation web app, printer connection</span></dd></div><div><dt><span class="zh">工具</span><span class="en" lang="en">Tools</span></dt><dd><span class="zh">JavaScript、MediaPipe、Jadens DP30P 热敏打印机、Excel、Claude、Codex</span><span class="en" lang="en">JavaScript, MediaPipe, Jadens DP30P thermal printer, Excel, Claude, Codex</span></dd></div></dl></aside>
+<div class="cs-main">
+<section class="cs-sec"><h2><span class="zh">动手试试</span><span class="en" lang="en">Try it</span></h2><div class="cs-body"><details class="demo" open><summary><span class="demo-k"><span class="zh">试一试</span><span class="en" lang="en">Try it</span></span><span class="demo-t"><span class="zh">输入或随机一个法律问题，打印小票，再决定要不要签字。</span><span class="en" lang="en">Ask a legal question, print the receipt, then decide whether to sign.</span></span><span class="demo-i" aria-hidden="true"></span></summary><div class="demo-body"><div class="bts"><div><input class="q" id="q" maxlength="80" placeholder="输入一个法律问题，例如：试用期可以直接辞退我吗？" aria-label="法律问题"><div class="row" style="margin-top:10px"><button class="btn pri" type="button" id="qgo"><span class="zh">让 AI 回答</span><span class="en" lang="en">Ask the AI</span></button><button class="btn" type="button" id="qrand"><span class="zh">随机一题</span><span class="en" lang="en">Random question</span></button></div><p class="score"><span class="zh">630 个 AI 法律答案的律师评分平均只有 5.08 / 10，白线是及格线 8 分。</span><span class="en" lang="en">630 AI legal answers averaged just 5.08/10 from lawyers. The white line is the pass mark of 8.</span></p><div class="meter"><span id="mbar"></span><em></em></div></div><div class="paper" id="paper"><div class="sm">BENEATH THE SIGNATURE · AI DRAFT</div><div id="qtxt" style="font-weight:600;margin-top:4px"></div><div class="mo" id="morse"></div><div class="sm" style="margin-top:8px"><span class="zh">在下面签名，表示你为这份答案负责</span><span class="en" lang="en">Sign below to take responsibility for this answer</span></div><canvas id="sig" aria-label="签名区"></canvas><div class="signed" id="signed"></div></div></div></div></details></div></section>
+<section class="cs-sec"><h2><span class="zh">数据</span><span class="en" lang="en">The data</span></h2><div class="cs-body"><p><span class="zh">Allens 2025 澳洲法律 AI 基准测试：7 种模型条件、30 道题、630 个答案，由 23 位资深律师评分，平均 5.08 / 10。小票长度对应模型距离及格线（8 分）的总差距，30 张共 12.16 米。</span><span class="en" lang="en">Allens AI Australian Law Benchmark 2025: 7 model conditions, 30 questions, 630 answers scored by 23 senior lawyers, mean 5.08/10. Each receipt&#x27;s length encodes the collective shortfall from a pass mark of 8 — 12.16 m of paper across 30 receipts.</span></p></div></section><section class="cs-sec"><h2><span class="zh">我做了什么</span><span class="en" lang="en">What I did</span></h2><div class="cs-body"><ol class="nar-list"><li><span class="zh">提出修订后的装置概念：从彩色文件和空椅子，改成单色小票、实时剪影和「打印再签字」。</span><span class="en" lang="en">Proposed the revised concept — from coloured documents and an empty chair to monochrome receipts, a live silhouette and print-then-sign.</span></li><li><span class="zh">设计摩斯码小票模板并整理翻译内容，用一张摩斯码表格同时驱动小票和网页。</span><span class="en" lang="en">Designed the Morse-code receipt templates and translated content, with one Morse spreadsheet driving both receipts and site.</span></li><li><span class="zh">开发工作台网页：输入问题 → 匹配 30 道题之一 → 回放 21 个真实评分 → 本地人像分割（不上传、不保存）→ 剪影填满摩斯码 → 打印。</span><span class="en" lang="en">Built the workstation app: type a question → match one of 30 → replay 21 real scores → on-device silhouette (never uploaded or stored) → Morse-filled silhouette → print.</span></li><li><span class="zh">解决热敏打印机直连：通过 USB 直接驱动 Jadens DP30P 打印。</span><span class="en" lang="en">Solved direct printing to the Jadens DP30P thermal printer over USB.</span></li><li><span class="zh">Lisa 负责视觉方向、7 种模型的描图纸图案和 30 张小票的制作。</span><span class="en" lang="en">Lisa led the visual direction, the tracing-paper patterns for the seven models and the set of 30 receipts.</span></li></ol></div></section>
+<section class="cs-sec"><h2><span class="zh">成果</span><span class="en" lang="en">Outcome</span></h2><div class="cs-body"><p class="outcome"><span class="zh">第 13 周展出：工作台、两层悬挂小票、红线和展墙说明。测试后发现热敏纸会卷曲，悬挂的一组改用 A3 打印后手工裁切。</span><span class="en" lang="en">Exhibited in Week 13 with the workstation, two tiers of hanging receipts, red wool and a wall didactic. Thermal paper curled in testing, so the hanging set was printed on A3 and hand-cut.</span></p></div></section>
+</div>
+</div>
+<section class="wrap cs-gal"><h2 class="gal-h"><span class="zh">过程与细节</span><span class="en" lang="en">Process &amp; details</span></h2><div class="gal"><figure><img src="../img/bts-site.jpg" width="1400" height="875" alt="工作台网页：AI 生成草稿，你决定要不要签字" loading="lazy" decoding="async"><figcaption><span class="zh">工作台网页：AI 生成草稿，你决定要不要签字</span><span class="en" lang="en">Workstation: AI produces the draft, you decide whether to sign</span></figcaption></figure><figure><img src="../img/bts-type.jpg" width="944" height="861" alt="观众输入法律问题" loading="lazy" decoding="async"><figcaption><span class="zh">观众输入法律问题</span><span class="en" lang="en">A visitor types a legal question</span></figcaption></figure><figure><img src="../img/bts-print.jpg" width="858" height="1277" alt="热敏打印剪影小票" loading="lazy" decoding="async"><figcaption><span class="zh">热敏打印剪影小票</span><span class="en" lang="en">Printing the silhouette receipt</span></figcaption></figure><figure><img src="../img/bts-hold.jpg" width="944" height="861" alt="打印出的摩斯码剪影" loading="lazy" decoding="async"><figcaption><span class="zh">打印出的摩斯码剪影</span><span class="en" lang="en">The printed Morse silhouette</span></figcaption></figure><figure><img src="../img/bts-sign.jpg" width="944" height="861" alt="决定是否签字" loading="lazy" decoding="async"><figcaption><span class="zh">决定是否签字</span><span class="en" lang="en">Deciding whether to sign</span></figcaption></figure><figure><img src="../img/bts-desk.jpg" width="858" height="1277" alt="展览现场" loading="lazy" decoding="async"><figcaption><span class="zh">展览现场</span><span class="en" lang="en">At the exhibition</span></figcaption></figure><figure><img src="../img/bts-marks.jpg" width="1400" height="700" alt="10 个法律领域的标记" loading="lazy" decoding="async"><figcaption><span class="zh">10 个法律领域的标记</span><span class="en" lang="en">Marks for the 10 areas of law</span></figcaption></figure></div></section>
+<nav class="wrap pn"><a href="inside-a-drop-of-saliva.html"><small><span class="zh">上一个</span><span class="en" lang="en">Previous</span></small><span class="zh">Inside a Drop of Saliva 实验室互动灯箱</span><span class="en" lang="en">Inside a Drop of Saliva</span></a><a href="lulu.html"><small><span class="zh">下一个</span><span class="en" lang="en">Next</span></small><span class="zh">Lulu AI 小羊陪伴机器人</span><span class="en" lang="en">Lulu, an AI sheep companion</span></a></nav>
+</article>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<div class="foot-main">
+<div><p class="eyebrow"><span class="zh">联系</span><span class="en" lang="en">Contact</span></p><h2 class="foot-h"><span class="zh">正在寻找交互设计、AI 硬件与 AI 产品方向的实习机会。</span><span class="en" lang="en">Looking for internships in interaction design, AI hardware and AI product.</span></h2></div>
+<div class="foot-links"><a class="mail" href="mailto:Kyrawang108@gmail.com">Kyrawang108@gmail.com</a><a href="https://github.com/silviawang5888-create" target="_blank" rel="noopener">GitHub ↗</a><a href="../about.html"><span class="zh">教育与技能 →</span><span class="en" lang="en">Education &amp; skills →</span></a></div>
+</div>
+<div class="foot-base"><span>© 2026 Xingli Wang (Kyra)</span><a href="#top"><span class="zh">回到顶部 ↑</span><span class="en" lang="en">Back to top ↑</span></a></div>
+</div></footer>
+<div class="lb" hidden><button type="button" class="lb-x" aria-label="关闭 Close">×</button><img alt=""><p></p></div>
+<script src="../site.js"></script>
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const zh=()=>document.documentElement.dataset.lang!=='en';
+function fit(cv){const d=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;cv.width=w*d;cv.height=h*d;const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);return {c,w,h}}
+function runner(cv,frame){let on=false,raf=0;const loop=t=>{frame(t);raf=on?requestAnimationFrame(loop):0};
+  new IntersectionObserver(es=>{on=es[0].isIntersecting&&!still;if(on&&!raf)raf=requestAnimationFrame(loop);if(!on)frame(performance.now())}).observe(cv)}
+
+/* ---------- The Baby Island ---------- */
+if(document.getElementById('chips')){const chips=document.getElementById('chips'),prods=[...document.querySelectorAll('.prod')],n=document.getElementById('cartn');let count=0;
+chips.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;chips.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  prods.forEach(p=>p.hidden=!(b.dataset.s==='all'||p.dataset.s===b.dataset.s))});
+prods.forEach(p=>p.querySelector('button').addEventListener('click',ev=>{const b=ev.currentTarget;count++;n.textContent=count;n.classList.add('bump');setTimeout(()=>n.classList.remove('bump'),250);
+  b.classList.add('ok');const old=b.innerHTML;b.innerHTML='<span>✓</span>';setTimeout(()=>{b.classList.remove('ok');b.innerHTML=old},1100)}));
+const sv=document.getElementById('sview'),shop=document.getElementById('shop');
+sv.addEventListener('click',()=>{const m=shop.classList.toggle('mob');sv.innerHTML=m?'<span class="zh">切换电脑视图</span><span class="en" lang="en">Switch to desktop</span>':'<span class="zh">切换手机视图</span><span class="en" lang="en">Switch to mobile</span>'});}
+
+/* ---------- Inside a Drop of Saliva ---------- */
+if(document.getElementById('sal')){const cv=document.getElementById('sal');let g=fit(cv);new ResizeObserver(()=>{g=fit(cv);draw(performance.now())}).observe(cv);
+const COL=['#ff7a1a','#2fd6c0','#8a5cff','#ff3d8a'];let journey=-1,boost=[0,0,0,0];
+function layout(){const {w,h}=g;const bw=Math.min(w*.17,h*.62),gapx=(w-bw*4)/5;return {bw,gapx,y:(h-bw)/2}}
+function draw(t){const {c,w,h}=g;c.clearRect(0,0,w,h);const {bw,gapx,y}=layout();const n=16,s=bw/n;
+  const jt=journey<0?-1:(t-journey)/1000;if(jt>9)journey=-1;
+  for(let b=0;b<4;b++){const x0=gapx+b*(bw+gapx);
+    // bridge to next box
+    if(b<3){const bx=x0+bw,len=gapx,cols=Math.max(4,Math.floor(len/s));for(let i=0;i<cols;i++)for(let r=0;r<3;r++){const px=bx+(i+.5)*len/cols,py=h/2+(r-1)*s;
+      let a=.06;if(jt>=0){const head=(jt-(b*2+1.6))/0.6;const pos=i/cols;if(head>pos&&head<pos+.35)a=1}
+      c.fillStyle=a>.5?COL[b+1]:'#1d1c24';c.globalAlpha=a>.5?1:1;c.beginPath();c.arc(px,py,s*.28,0,7);c.fill()}}
+    c.strokeStyle='#2a2933';c.strokeRect(x0-3,y-3,bw+6,bw+6);
+    let lvl=Math.max(.22,boost[b]);if(jt>=0)lvl=Math.max(lvl,Math.max(0,1-Math.abs(jt-(b*2+1))/1.6));
+    for(let i=0;i<n;i++)for(let j=0;j<n;j++){const cx=i-7.5,cy=j-7.5;let v=0;
+      if(b===0)v=.5+.5*Math.sin(Math.hypot(cx,cy)*.9-t/250);
+      else if(b===1)v=.5+.5*Math.sin(cx*.6+t/300)*Math.cos(cy*.35-t/500);
+      else if(b===2)v=(((i+Math.floor(t/180))%8===0)||((j+Math.floor(t/240))%8===0))?1:.08;
+      else v=((i*7+j*13)%64)/64<((t/40)%64)/64?1:.06;
+      const a=.07+.93*v*lvl;c.globalAlpha=Math.max(.07,a);c.fillStyle=a>.12?COL[b]:'#24232c';c.beginPath();c.arc(x0+(i+.5)*s,y+(j+.5)*s,s*.36,0,7);c.fill()}
+    c.globalAlpha=1;c.fillStyle='#8e8b96';c.font='12px Instrument, sans-serif';c.textAlign='center';c.fillText(['Pattern','Sense','Connect','Assemble'][b],x0+bw/2,y+bw+18)}
+  boost=boost.map(v=>Math.max(0,v-.008))}
+runner(cv,draw);
+document.getElementById('salgo').addEventListener('click',()=>{journey=performance.now();if(still)draw(performance.now()+3000)});
+document.querySelectorAll('[data-b]').forEach(b=>b.addEventListener('click',()=>{boost[+b.dataset.b]=1;if(still)draw(performance.now())}));}
+
+/* ---------- Beneath the Signature ---------- */
+if(document.getElementById('q')){const M={a:'.-',b:'-...',c:'-.-.',d:'-..',e:'.',f:'..-.',g:'--.',h:'....',i:'..',j:'.---',k:'-.-',l:'.-..',m:'--',n:'-.',o:'---',p:'.--.',q:'--.-',r:'.-.',s:'...',t:'-',u:'..-',v:'...-',w:'.--',x:'-..-',y:'-.--',z:'--..',0:'-----',1:'.----',2:'..---',3:'...--',4:'....-',5:'.....',6:'-....',7:'--...',8:'---..',9:'----.'};
+const Q=['试用期可以直接辞退我吗？','Can my landlord keep my bond?','房东可以不退押金吗？','Do I own the logo a freelancer designed?','公司可以随便看我的工作邮箱吗？'];
+const q=document.getElementById('q'),paper=document.getElementById('paper'),mb=document.getElementById('mbar'),sig=document.getElementById('sig'),signed=document.getElementById('signed');
+function morse(s){let out=[];for(const ch of s.toLowerCase()){if(M[ch])out.push(M[ch]);else if(/\s/.test(ch))out.push('/');else{const code=ch.codePointAt(0);out.push(code.toString(2).slice(-6).replace(/0/g,'.').replace(/1/g,'-'))}}return out.join(' ')}
+function ask(text){text=(text||'').trim()||Q[0];document.getElementById('qtxt').textContent='Q: '+text;document.getElementById('morse').textContent=morse(text);
+  mb.style.width='0';paper.classList.remove('out');signed.textContent='';clear();requestAnimationFrame(()=>{mb.style.width='50.8%';setTimeout(()=>paper.classList.add('out'),500)})}
+document.getElementById('qgo').addEventListener('click',()=>ask(q.value));
+q.addEventListener('keydown',ev=>{if(ev.key==='Enter')ask(q.value)});
+document.getElementById('qrand').addEventListener('click',()=>{const t=Q[Math.floor(Math.random()*Q.length)];q.value=t;ask(t)});
+let sg,drawing=false,ink=0;function clear(){sg=fit(sig);sg.c.lineWidth=2.4;sg.c.lineCap='round';sg.c.strokeStyle='#1b1b1a';ink=0}
+sig.addEventListener('pointerdown',ev=>{if(!sg)clear();drawing=true;sig.setPointerCapture(ev.pointerId);const b=sig.getBoundingClientRect();sg.c.beginPath();sg.c.moveTo(ev.clientX-b.left,ev.clientY-b.top)});
+sig.addEventListener('pointermove',ev=>{if(!drawing)return;const b=sig.getBoundingClientRect();sg.c.lineTo(ev.clientX-b.left,ev.clientY-b.top);sg.c.stroke();ink++});
+sig.addEventListener('pointerup',()=>{drawing=false;if(ink>12)signed.textContent=zh()?'你签了。你确定这份 AI 答案是对的吗？':'You signed. Are you sure the AI answer is right?'});}
+
+/* ---------- Lulu ---------- */
+if(document.getElementById('lsvg')){const svg=document.getElementById('lsvg'),head=document.getElementById('lhead'),el=document.getElementById('el'),er=document.getElementById('er'),eyes=document.getElementById('eyes'),happy=document.getElementById('happy'),say=document.getElementById('lsay'),toy=svg.closest('.demo-body')||svg.parentNode;
+const LINES_ZH=['咩～你好呀！','今天也要好好吃饭哦。','被摸头好开心！','要不要听我唱歌？','我在看着你哦 👀'.replace(' 👀','')],LINES_EN=['Baa~ hello!','Remember to eat well today.','Head pats make me happy!','Want to hear me sing?','I’m watching you.'];
+let i=0;
+function look(ev){const b=svg.getBoundingClientRect();const x=(ev.clientX-b.left)/b.width*320,y=(ev.clientY-b.top)/b.height*260;
+  const dx=Math.max(-1,Math.min(1,(x-160)/160)),dy=Math.max(-1,Math.min(1,(y-118)/140));
+  el.setAttribute('x',128+dx*8);er.setAttribute('x',174+dx*8);el.setAttribute('y',106+dy*5);er.setAttribute('y',106+dy*5);
+  head.style.transform=`rotate(${dx*12}deg)`}
+toy.addEventListener('pointermove',look);
+function pat(){eyes.style.display='none';happy.style.display='';i=(i+1)%LINES_ZH.length;say.textContent=zh()?LINES_ZH[i]:LINES_EN[i];setTimeout(()=>{eyes.style.display='';happy.style.display='none'},1300)}
+document.getElementById('lpat').addEventListener('click',pat);svg.addEventListener('click',pat);
+document.getElementById('lsing').addEventListener('click',()=>{say.textContent=zh()?'♪ 咩咩咩～跟着节奏摇摆 ♪':'♪ Baa baa baa~ dancing along ♪';svg.classList.remove('dancing');void svg.offsetWidth;svg.classList.add('dancing');
+  try{const ac=new (window.AudioContext||window.webkitAudioContext)();[523,587,659,784,659,587].forEach((f,k)=>{const o=ac.createOscillator(),gn=ac.createGain();o.type='triangle';o.frequency.value=f;gn.gain.setValueAtTime(.0001,ac.currentTime+k*.22);gn.gain.exponentialRampToValueAtTime(.12,ac.currentTime+k*.22+.02);gn.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+k*.22+.2);o.connect(gn).connect(ac.destination);o.start(ac.currentTime+k*.22);o.stop(ac.currentTime+k*.22+.22)})}catch(e){}});}
+
+/* ---------- Beep After ---------- */
+if(document.getElementById('langs')){const L=[["한국어", "Korean", "안녕하세요 사랑해요", "hello i love you", 1], ["中文", "Chinese", "你好我想要看电视", "Hello I want to watch TV", 1], ["Español", "Spanish", "Hola me llamo Ari y estoy haciendo una prueba de sonido", "Hi, my name is Ari and I'm doing a sound test", 1], ["日本語", "Japanese", "おはよう", "Good morning", 1], ["ภาษาไทย", "Thai", "สวัสดีจากเมลเบิร์น", "Hello from Melbourne", 0], ["हिन्दी", "Hindi", "नमस्ते, आप कैसे हैं?", "Hello, how are you?", 0], ["Indonesia", "Indonesian", "Halo, senang bertemu!", "Hi, nice to meet you!", 0], ["English", "English", "Leave a message after the beep!", "Leave a message after the beep!", 0]];const wave=document.getElementById('wave'),t=document.getElementById('ticket');let wg=fit(wave),playing=0;
+new ResizeObserver(()=>{wg=fit(wave)}).observe(wave);
+function drawWave(ts){const {c,w,h}=wg;c.clearRect(0,0,w,h);const amp=playing&&ts-playing<1600?1:0;c.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue('--accent');c.lineWidth=2;c.beginPath();
+  for(let x=0;x<w;x+=3){const y=h/2+Math.sin(x*.12+ts/60)*Math.sin(x*.023+ts/300)*(h*.38)*amp*(.4+.6*Math.random());x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}
+runner(wave,drawWave);
+document.getElementById('langs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const k=+b.dataset.i,l=L[k];
+  document.querySelectorAll('#langs button').forEach(x=>x.classList.toggle('on',x===b));playing=performance.now();t.classList.remove('out');
+  try{const ac=new (window.AudioContext||window.webkitAudioContext)(),o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.35);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.36)}catch(e){}
+  setTimeout(()=>{document.getElementById('tl').textContent='['+l[1]+']';document.getElementById('to').textContent=l[2];document.getElementById('te').textContent=l[3];
+    document.getElementById('tn').textContent=l[4]?(zh()?'展览现场的真实留言':'A real message from the exhibition'):(zh()?'示例留言':'Sample message');t.classList.add('out')},900)});}
+
+/* ---------- Cells In Flow ---------- */
+if(document.getElementById('cells')){const cv=document.getElementById('cells');let g=fit(cv);new ResizeObserver(()=>{g=fit(cv);seed()}).observe(cv);
+let P=[],mx=-1e3,my=-1e3,lastMove=0,vel=0;
+function seed(){const {w,h}=g;const n=Math.round(Math.min(420,w*h/700));P=[];for(let i=0;i<n;i++)P.push({x:Math.random()*w,y:Math.random()*h,vx:0,vy:0})}
+seed();
+const par=[];function find(i){while(par[i]!==i){par[i]=par[par[i]];i=par[i]}return i}
+function frame(t){const {c,w,h}=g;c.fillStyle='rgba(6,6,8,.35)';c.fillRect(0,0,w,h);const R=16,cell=R,cols=Math.ceil(w/cell)+1,grid=new Map();
+  const moving=t-lastMove<120&&vel>4;
+  P.forEach((p,i)=>{const a=Math.sin(p.x*.008+t/2200)*Math.cos(p.y*.009-t/2600)*Math.PI*2;p.vx+=Math.cos(a)*.05;p.vy+=Math.sin(a)*.05;
+    const dx=mx-p.x,dy=my-p.y,d=Math.hypot(dx,dy);if(d<140&&d>1){const f=(moving?-1.4:.35)*(1-d/140);p.vx+=dx/d*f;p.vy+=dy/d*f}
+    p.vx*=.94;p.vy*=.94;p.x=(p.x+p.vx+w)%w;p.y=(p.y+p.vy+h)%h;par[i]=i;const key=Math.floor(p.x/cell)+Math.floor(p.y/cell)*cols;(grid.get(key)||grid.set(key,[]).get(key)).push(i)});
+  c.strokeStyle='rgba(255,255,255,.18)';c.lineWidth=1;c.beginPath();
+  P.forEach((p,i)=>{const gx=Math.floor(p.x/cell),gy=Math.floor(p.y/cell);for(let ox=-1;ox<=1;ox++)for(let oy=-1;oy<=1;oy++){const arr=grid.get(gx+ox+(gy+oy)*cols);if(!arr)continue;
+    for(const j of arr){if(j<=i)continue;const q=P[j];if(Math.abs(p.x-q.x)+Math.abs(p.y-q.y)<R){par[find(i)]=find(j);c.moveTo(p.x,p.y);c.lineTo(q.x,q.y)}}}});c.stroke();
+  const groups=new Map();P.forEach((p,i)=>{const r=find(i);(groups.get(r)||groups.set(r,[]).get(r)).push(p)});
+  for(const gp of groups.values()){if(gp.length<10)continue;let sx=0,sy=0;gp.forEach(p=>{sx+=p.x;sy+=p.y});sx/=gp.length;sy/=gp.length;const r=6+Math.sqrt(gp.length)*4;
+    const gr=c.createRadialGradient(sx,sy,0,sx,sy,r*2);gr.addColorStop(0,'rgba(255,255,255,.55)');gr.addColorStop(.4,'rgba(255,214,120,.18)');gr.addColorStop(1,'rgba(255,214,120,0)');c.fillStyle=gr;c.beginPath();c.arc(sx,sy,r*2,0,7);c.fill();
+    if(gp.length>40)gp.forEach(p=>{const a=Math.random()*7;p.vx+=Math.cos(a)*3;p.vy+=Math.sin(a)*3})}
+  c.fillStyle='#fff';P.forEach(p=>c.fillRect(p.x-.9,p.y-.9,1.8,1.8));
+  if(mx>0){c.strokeStyle='rgba(255,210,63,.7)';c.lineWidth=1.5;c.beginPath();c.arc(mx,my,moving?22:10,0,7);c.stroke()}}
+runner(cv,frame);
+cv.addEventListener('pointermove',ev=>{const b=cv.getBoundingClientRect(),x=ev.clientX-b.left,y=ev.clientY-b.top;vel=Math.hypot(x-mx,y-my);mx=x;my=y;lastMove=performance.now()});
+cv.addEventListener('pointerleave',()=>{mx=my=-1e3});
+function burst(x,y,rad){P.forEach(p=>{const dx=p.x-x,dy=p.y-y,d=Math.hypot(dx,dy)||1;if(d<rad){p.vx+=dx/d*6;p.vy+=dy/d*6}})}
+cv.addEventListener('pointerdown',ev=>{const b=cv.getBoundingClientRect();burst(ev.clientX-b.left,ev.clientY-b.top,80)});
+document.getElementById('cpop').addEventListener('click',()=>burst(g.w/2,g.h/2,9999));}
+}
+</script>
+</body>
+</html>

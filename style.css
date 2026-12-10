@@ -54,7 +54,7 @@ html[data-lang="en"] body{letter-spacing:0}
 
 /* hero */
 .hero{padding:clamp(72px,11vw,148px) 0 clamp(72px,9vw,120px)}
-.hero-in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(40px,7vw,96px);align-items:end}
+.hero-in{display:block}.hero-txt{max-width:860px}
 .hero h1{margin-top:28px;font-size:clamp(28px,3.7vw,46px);line-height:1.38;font-weight:600;letter-spacing:.01em}
 .hero h1 .ln{display:inline-block}
 html[data-lang="en"] .hero h1{line-height:1.15;letter-spacing:-.02em}
